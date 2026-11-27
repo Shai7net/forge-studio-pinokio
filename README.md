@@ -7,23 +7,23 @@ language).
 
 **Windows 10/11 and an NVIDIA card with 8 GB or more only** (like Forge Studio itself).
 
-## What's new (0.1.9)
+## What's new (0.1.10)
+
+- **A picture editor inside the video editor**: inpaint and outpaint with Forge's own options (soft inpainting
+  included) and HakuImg's colour, curve, blur, sketch, pixel art, glow and lens effects with a live preview.
+- **Right-click a picture → a video** with any video model (Wan 2.2, LTX 2.3, MiniMax-H3), and 224 transitions and
+  28 effects on the timeline.
+- **New tabs**: HakuImg and a 3D OpenPose editor whose poses go straight into ControlNet units.
+- **A tidier, faster interface**: the checkpoint above Generate, a LoRA gallery beside the styles, a Recent strip
+  with a zoomable viewer, a friendlier Video Studio, and a page ready in about half the time.
+
+## 0.1.9
 
 - **One click for a video model**: in Video Studio → Models, choose a model and press *Download and set up this
   model*. Its files download and its engine is set up in the same click (MiniMax-H3 builds FIBO 2.0's engine first
   when it is missing).
 - **Fast downloads**: Forge Studio now brings aria2c, so big model files come in 8 connections at once and resume
   where they stopped.
-
-## 0.1.8
-
-- **MiniMax-H3 FL2V · W4A8 · 8 GB** in Video Studio, beside Wan 2.2 and LTX 2.3: text, image and first + last frame
-  video on an 8 GB card.
-- **Image + Audio to Video** picks LTX by itself and makes the whole recording, even longer than 8 seconds; length,
-  shape and frame rate come from your picture or video.
-- **Editor**: ⏪ Reverse in a clip's right-click menu, AI joins between shots that keep every track in step, and 🌐 in
-  every prompt box to write the English prompt from Hebrew or any language.
-- Smoother playback, Lip sync without stutter, and Stop that really stops an AI job.
 
 Already installed? Press **Update** in Pinokio. All changes: [releases](https://github.com/Shai7net/forge-studio/releases).
 
@@ -32,13 +32,14 @@ Already installed? Press **Update** in Pinokio. All changes: [releases](https://
 <table>
 <tr>
 <td width="30%" align="center"><a href="media/forge-studio-film.mp4"><img src="media/film-poster.jpg" alt="Forge Studio film" width="240"></a><br><a href="media/forge-studio-film.mp4"><b>▶ The film (23 s)</b></a><br><sub>Every shot, and the music, made in Forge Studio</sub></td>
-<td><a href="media/forge-studio.png"><img src="media/forge-studio.png" alt="Forge Studio: the timeline video editor"></a><br><sub><b>Forge Studio</b>: the timeline video editor</sub></td>
+<td><a href="media/forge-studio.png"><img src="media/forge-studio.png" alt="Forge Studio: the timeline video editor"></a><br><sub><b>Forge Studio</b>: the timeline video editor, with 224 transitions and 28 effects</sub></td>
 </tr>
 </table>
 
 | | |
 |---|---|
-| <a href="media/txt2img.png"><img src="media/txt2img.png" alt="txt2img with extension cards and the timeline bar"></a><br><sub><b>txt2img</b>: extension cards, and the timeline under the result</sub> | <a href="media/video-studio.png"><img src="media/video-studio.png" alt="Video Studio, Text to Video"></a><br><sub><b>Video Studio</b>: Wan 2.2, LTX 2.3 and MiniMax-H3 video</sub> |
+| <a href="media/txt2img.png"><img src="media/txt2img.png" alt="txt2img: the checkpoint above Generate, the Recent strip and the timeline bar"></a><br><sub><b>txt2img</b>: the checkpoint above Generate, the Recent strip, the timeline under the result</sub> | <a href="media/video-studio.png"><img src="media/video-studio.png" alt="Video Studio, Text to Video"></a><br><sub><b>Video Studio</b>: Wan 2.2, LTX 2.3 and MiniMax-H3 video</sub> |
+| <a href="media/image-workspace.jpg"><img src="media/image-workspace.jpg" alt="The image workspace with HakuImg's effects"></a><br><sub><b>Image workspace</b>: layers, AI tools, inpaint and HakuImg's effects</sub> | <a href="media/3d-openpose.jpg"><img src="media/3d-openpose.jpg" alt="The 3D OpenPose editor"></a><br><sub><b>3D OpenPose editor</b>: pose a figure, send it to ControlNet</sub> |
 
 ## Use
 
