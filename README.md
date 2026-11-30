@@ -7,7 +7,19 @@ language).
 
 **Windows 10/11 and an NVIDIA card with 8 GB or more only** (like Forge Studio itself).
 
-## What's new (0.1.10)
+## What's new (0.1.11)
+
+- **A storyboard for your films** (Characters tab): projects of folders - episodes, scenes, shots - where each shot
+  holds its characters and location and what happens in plain words; one press sends it all to Ingredients to Video
+  (or Image to Video, FIBO / FLUX 3 native, img2img, Inpaint) with a prompt written for it, the results come back
+  into the shot, and the chosen takes go to the editor's timeline in order.
+- **Characters**: one main view for the sheet just drawn and the character chosen, with direct sends everywhere.
+- **img2img → Expand**: click a shape (9:16, 16:9, 21:9 ...) and Generate; the new area joins without a seam.
+- **Drag from Recent anywhere**: any picture or video of the Recent strip goes into any picture or video box.
+- **Installer**: choose which tabs to install (the main ones come checked) and accept FLUX 3's license once, with a
+  checked token that is kept for later downloads.
+
+## 0.1.10
 
 - **A picture editor inside the video editor**: inpaint and outpaint with Forge's own options (soft inpainting
   included) and HakuImg's colour, curve, blur, sketch, pixel art, glow and lens effects with a live preview.
