@@ -7,7 +7,18 @@ language).
 
 **Windows 10/11 and an NVIDIA card with 8 GB or more only** (like Forge Studio itself).
 
-## What's new (0.1.11)
+## What's new (0.1.12)
+
+- **🎙 Dialogue** (new tab): the talking shots of a scene as rows - a face and words (a voice is made), your recording
+  or your own face acting the line; the lip engine is picked for the face; **Generate all** joins the scene.
+- **👥 Multi-dialogue**: several people in one shot. The faces are found and coloured; paint each part of speech in
+  its person's colour, play the parts with the shot to see they fall right, and each person gets lips on their own
+  face only.
+- **🔗 FRAME TO FRAME** in the editor: join two shots into one continuous shot from any shot, however you cut them, with
+  any installed video model (Wan 2.2, LTX 2.3, MiniMax-H3) or AnimateDiff, with or without AI sound.
+- Time Strata is easier to use, the result button bar is tidy, and **FaceFusion** is an optional installer part.
+
+## 0.1.11
 
 - **A storyboard for your films** (Characters tab): projects of folders - episodes, scenes, shots - where each shot
   holds its characters and location and what happens in plain words; one press sends it all to Ingredients to Video
