@@ -30,9 +30,16 @@ module.exports = {
       params: { message: "git clone https://github.com/Shai7net/forge-studio app" }
     },
     {
+      when: "{{platform === 'win32'}}",
       method: "shell.run",
       // the installer itself (install.bat only adds a closing pause for people who double-click it)
       params: { path: "app", message: "powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -Yes -NoShortcut -Models {{local.models}}" }
+    },
+    {
+      when: "{{platform !== 'win32'}}",
+      method: "shell.run",
+      // Linux: the same steps (needs git, curl and a C/C++ compiler: sudo apt install build-essential)
+      params: { path: "app", message: "bash installer/install.sh --yes --no-shortcut --models {{local.models}}" }
     },
     { method: "notify", params: { html: "Forge Studio is installed. Press Start." } }
   ]

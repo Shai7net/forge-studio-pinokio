@@ -5,9 +5,18 @@ Stable Diffusion WebUI Forge for one PC with an 8 GB NVIDIA card (FLUX 3, FIBO 2
 AnimateDiff, Deforum, Simulation 360, Time Strata, Characters, a timeline video editor and a prompt writer for any
 language).
 
-**Windows 10/11 and an NVIDIA card with 8 GB or more only** (like Forge Studio itself).
+**Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
+(Blackwell) need driver 580 or newer.
 
-## What's new (0.1.12)
+## What's new (0.1.13)
+
+- **RTX 50 cards** work now: the installer recognises them and installs PyTorch 2.9.1 with CUDA 12.8 (no xformers),
+  and FaceFusion gets ONNX Runtime 1.32 with kernels for them. Press **Update** to get it.
+- **Linux** (new, still young): Pinokio uses Forge Studio's own `install.sh` / `forge-studio.sh` there.
+- **Characters**: reference pictures from several folders at once.
+- **Models**: the recommended SD 1.5 checkpoint is now **CyberRealistic**, in place of DreamShaper 8.
+
+## 0.1.12
 
 - **🎙 Dialogue** (new tab): the talking shots of a scene as rows - a face and words (a voice is made), your recording
   or your own face acting the line; the lip engine is picked for the face; **Generate all** joins the scene.

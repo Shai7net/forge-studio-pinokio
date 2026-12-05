@@ -1,7 +1,7 @@
 module.exports = {
   version: "7.0",
   title: "Forge Studio",
-  description: "[WINDOWS + NVIDIA 8 GB] An AI creative studio on Stable Diffusion WebUI Forge: FLUX 3, FIBO 2.0, SDXL, Wan 2.2 video, AnimateDiff, Deforum, Simulation 360, Time Strata, Characters and a timeline video editor, with a prompt writer for any language. https://github.com/Shai7net/forge-studio",
+  description: "[WINDOWS / LINUX + NVIDIA 8 GB] An AI creative studio on Stable Diffusion WebUI Forge: FLUX 3, FIBO 2.0, SDXL, Wan 2.2 video, AnimateDiff, Deforum, Simulation 360, Time Strata, Characters and a timeline video editor, with a prompt writer for any language. https://github.com/Shai7net/forge-studio",
   icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/forge/webui/venv")

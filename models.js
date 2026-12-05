@@ -19,10 +19,24 @@ module.exports = {
       }
     },
     {
+      // kept for the next step(s): `input` is only the previous step's result
+      method: "local.set",
+      params: { models: "{{input.models}}", hf: "{{input.hf}}" }
+    },
+    {
+      when: "{{platform === 'win32'}}",
       method: "shell.run",
       params: {
         path: "app",
-        message: "call installer\\env.bat && powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -ModelsOnly -Yes -Models {{input.models}}{{input.hf ? ' -HfToken ' + input.hf : ''}}"
+        message: "call installer\\env.bat && powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -ModelsOnly -Yes -Models {{local.models}}{{local.hf ? ' -HfToken ' + local.hf : ''}}"
+      }
+    },
+    {
+      when: "{{platform !== 'win32'}}",
+      method: "shell.run",
+      params: {
+        path: "app",
+        message: "bash installer/install.sh --models-only --yes --models {{local.models}}{{local.hf ? ' --hf-token ' + local.hf : ''}}"
       }
     }
   ]

@@ -7,10 +7,18 @@ module.exports = {
       message: "git pull"
     }
   }, {
+    when: "{{platform === 'win32'}}",
     method: "shell.run",
     params: {
       path: "app",
       message: "call installer\\env.bat && git pull --ff-only && powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -Yes -NoShortcut -Models none"
+    }
+  }, {
+    when: "{{platform !== 'win32'}}",
+    method: "shell.run",
+    params: {
+      path: "app",
+      message: "git pull --ff-only && bash installer/install.sh --yes --no-shortcut --models none"
     }
   }]
 }
