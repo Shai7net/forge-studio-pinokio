@@ -1,14 +1,25 @@
 # Forge Studio for Pinokio
 
 A 1-click launcher for [Forge Studio](https://github.com/Shai7net/forge-studio): an AI creative studio built on
-Stable Diffusion WebUI Forge for one PC with an 8 GB NVIDIA card (FLUX 3, FIBO 2.0, SDXL / SD 1.5, Wan 2.2, LTX 2.3 and MiniMax-H3 video,
+Stable Diffusion WebUI Forge for one PC with an 8 GB NVIDIA card (FLUX 3, FIBO 2.0, Ideogram 4.6, SDXL / SD 1.5, Wan 2.2, LTX 2.3 and MiniMax-H3 video,
 AnimateDiff, Deforum, Simulation 360, Time Strata, Characters, a timeline video editor and a prompt writer for any
 language).
 
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.13)
+## What's new (0.1.14)
+
+- **Ideogram 4.6 Dev** (new model): the strongest here at drawing text, Hebrew too. Write in any language and press
+  🌐: it becomes Ideogram's own JSON caption. Up to five reference pictures, LoRAs from the gallery.
+- **Video Studio → Replace the environment** (new tab): the filmed people stay, the place around them is redrawn from
+  a sentence.
+- **Characters**: FLUX 3 Klein or Ideogram 4.6 draws the sheet. Every pose comes out in HD on its own, and the arrows
+  go through them. A frog with the percent, and Stop.
+- **Translation strength** under every 🌐, from a dry literal translation for edits to a creative prompt.
+- Linux / macOS: the output folders are fixed. Press **Update** to get it all.
+
+## 0.1.13
 
 - **RTX 50 cards** work now: the installer recognises them and installs PyTorch 2.9.1 with CUDA 12.8 (no xformers),
   and FaceFusion gets ONNX Runtime 1.32 with kernels for them. Press **Update** to get it.
