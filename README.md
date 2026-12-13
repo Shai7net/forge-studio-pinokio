@@ -8,7 +8,20 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.16)
+## What's new (0.1.17)
+
+- **⬇ Models** (new button beside the checkpoint): download the models from inside the interface, with progress, Stop and
+  Go on, and a queue. One field for the Hugging Face token that FLUX 3 and Ideogram 4.6 need. FIBO 2.0 and Ideogram 4.6
+  get their engine in the same press.
+- **Video Studio → Replace video** (new tab): replace a character (up to four people), the environment, or an object you
+  paint over, in a video you filmed. Characters and environments work with Wan 2.2 or MiniMax-H3, objects with MiniMax-H3.
+- **Characters → Drawn views**: the character is drawn again at full size in every pose you choose.
+- MiniMax-H3 videos in 8 or 4 steps instead of 20, and much faster enlarging on RTX cards.
+- MiniMax-H3's license does not cover the EU, the UK, South Korea and the USA. Wan 2.2 has no such limit.
+
+Press **Update** to get it all. [The full list](https://github.com/Shai7net/forge-studio/releases/tag/v0.1.17).
+
+## 0.1.16
 
 - **Fixed:** Characters and the 🌐 prompt writer stopped on a new installation with *FileNotFoundError:
   llama-server.log*. Press **Update** to get it.
@@ -112,7 +125,7 @@ second half is the finished film.
   Forge Studio into `app/` and runs its own installer without questions; the installer brings its own Python 3.10,
   git, uv, ffmpeg and llama.cpp into `app/system` and changes nothing system-wide. About 15 GB plus the models.
 - **Start**: runs the server on a free port; **Open Web UI** opens it.
-- **Download models**: more models later (a preset or groups such as `sd15,animatediff,controlnet,video,flux3`, see
+- **Download models**: more models later, also from **⬇ Models** inside the interface (a preset or groups such as `sd15,animatediff,controlnet,video,flux3`, see
   `app/installer/models.json`), with an optional Hugging Face token for gated models (FLUX 3 Klein).
 - **Update**: this launcher and Forge Studio (its installer runs again with no new models and keeps your settings,
   models and data).
