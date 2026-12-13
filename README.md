@@ -8,7 +8,16 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.14)
+## What's new (0.1.15)
+
+- **Fixed:** MiniMax-H3 and LTX videos in Video Studio are saved again. In 0.1.14 they were computed to the end and
+  then failed with *No module named 'cv2'*. Press **Update** to get it.
+- **[Everything in Forge Studio](https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md)**: every
+  capability, model and extension on one page, with examples.
+- MiniMax-H3's license does not cover the EU, the UK, South Korea and the USA. LTX 2.3 and Wan 2.2 are the other
+  video engines.
+
+## 0.1.14
 
 - **Ideogram 4.6 Dev** (new model): the strongest here at drawing text, Hebrew too. Write in any language and press
   🌐: it becomes Ideogram's own JSON caption. Up to five reference pictures, LoRAs from the gallery.
@@ -71,6 +80,13 @@ language).
 Already installed? Press **Update** in Pinokio. All changes: [releases](https://github.com/Shai7net/forge-studio/releases).
 
 ## See it
+
+**[▶ The Frog Who Lit the Moon](https://github.com/Shai7net/forge-studio-pinokio/releases/tag/frog-film)** (3:08): the first half shows how each shot is made in the real tabs, and the
+second half is the finished film.
+
+| | |
+|---|---|
+| <a href="https://github.com/Shai7net/forge-studio-pinokio/releases/tag/frog-film"><img src="media/frog-film.jpg" alt="The frog wizard holds the moon"></a> | <a href="media/frog-film-explained.jpg"><img src="media/frog-film-explained.jpg" alt="The twelve steps from one sentence to the film" width="260"></a><br><sub>Twelve steps, from one sentence to the film</sub> |
 
 <table>
 <tr>
