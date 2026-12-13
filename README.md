@@ -8,10 +8,16 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.15)
+## What's new (0.1.16)
+
+- **Fixed:** Characters and the 🌐 prompt writer stopped on a new installation with *FileNotFoundError:
+  llama-server.log*. Press **Update** to get it.
+- **Fixed:** the lowest edge of the picture in the editor's viewer, and a pale frame in Infinite Zoom with FLUX 3.
+
+## 0.1.15
 
 - **Fixed:** MiniMax-H3 and LTX videos in Video Studio are saved again. In 0.1.14 they were computed to the end and
-  then failed with *No module named 'cv2'*. Press **Update** to get it.
+  then failed with *No module named 'cv2'*.
 - **[Everything in Forge Studio](https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md)**: every
   capability, model and extension on one page, with examples.
 - MiniMax-H3's license does not cover the EU, the UK, South Korea and the USA. LTX 2.3 and Wan 2.2 are the other
