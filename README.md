@@ -8,12 +8,19 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.19)
+## What's new (0.1.20)
+
+- Before this release every tab's main button was run in a fresh installation's default settings. What that found is
+  fixed: **Send to Cleaner** under a picture did nothing, **Wildcards Manager** appeared twice in the top bar, and the
+  3D OpenPose editor left an error in the browser console on every tab switch.
+- **Image Browser** is updated to its author's latest version (AVIF pictures, faster large folders).
+
+Press **Update** to get it.
+
+## 0.1.19
 
 - **Fixed:** in Characters, *Create the character sheet* stopped before drawing whenever **Drawn views** was chosen
   (the default), with *TypeError: unhashable type: 'dict'*. Thanks to Arkinou for the report.
-
-Press **Update** to get it, with the two fixes of 0.1.18.
 
 ## 0.1.18
 
