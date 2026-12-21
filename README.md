@@ -8,7 +8,21 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.17)
+## What's new (0.1.19)
+
+- **Fixed:** in Characters, *Create the character sheet* stopped before drawing whenever **Drawn views** was chosen
+  (the default), with *TypeError: unhashable type: 'dict'*. Thanks to Arkinou for the report.
+
+Press **Update** to get it, with the two fixes of 0.1.18.
+
+## 0.1.18
+
+- **Fixed:** when a PC could not reach NVIDIA's own server (pypi.nvidia.com), the whole installation stopped on its RTX
+  video upscaler. Now everything else installs, and a later **Update** adds the upscaler.
+- **Fixed:** in Video Studio, a finished video was lost to *Access is denied* when another program (an antivirus, a
+  preview) was reading it at that moment.
+
+## 0.1.17
 
 - **⬇ Models** (new button beside the checkpoint): download the models from inside the interface, with progress, Stop and
   Go on, and a queue. One field for the Hugging Face token that FLUX 3 and Ideogram 4.6 need. FIBO 2.0 and Ideogram 4.6
