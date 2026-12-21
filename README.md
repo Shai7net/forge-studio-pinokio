@@ -156,3 +156,5 @@ const { images } = await r.json();
 
 Each tab has its own routes too (`/forge-studio/*`, `/translator/write`, `/ui-skins/*` ...): see the READMEs inside
 `app/forge/webui/extensions/`.
+
+Forge Studio is free and open source. If it is useful to you, you can [sponsor its work](https://github.com/sponsors/Shai7net).
