@@ -14,6 +14,9 @@ language).
   fixed: **Send to Cleaner** under a picture did nothing, **Wildcards Manager** appeared twice in the top bar, and the
   3D OpenPose editor left an error in the browser console on every tab switch.
 - **Image Browser** is updated to its author's latest version (AVIF pictures, faster large folders).
+- **Slow internet lines**: installing and updating wait up to 5 minutes for a package that stands
+  still, instead of 30 seconds, and Pinokio no longer stops over a package Forge Studio can do without. If it still
+  stops, press **Update** again: what has already come down is kept.
 
 Press **Update** to get it.
 

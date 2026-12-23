@@ -1,3 +1,10 @@
+// For slow and crowded internet lines: wait up to 5 minutes for a package that stands still (uv's own limit is 30
+// seconds), try again more often, and fetch fewer at once. What has already come down is kept for the next try.
+const env = { UV_HTTP_TIMEOUT: "300", UV_HTTP_RETRIES: "5", UV_CONCURRENT_DOWNLOADS: "8" }
+// Pinokio stops a script at the word "error:". uv writes it also about a package the installer can go on without, so
+// the small-letter one is left to the installer; its own "ERROR:" (and Python's "Error:") still stops here.
+const on = [{ event: "/error:/", break: false }]
+
 module.exports = {
   requires: { bundle: "ai" },
   run: [
@@ -33,13 +40,13 @@ module.exports = {
       when: "{{platform === 'win32'}}",
       method: "shell.run",
       // the installer itself (install.bat only adds a closing pause for people who double-click it)
-      params: { path: "app", message: "powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -Yes -NoShortcut -Models {{local.models}}" }
+      params: { path: "app", env, on, message: "powershell -NoProfile -ExecutionPolicy Bypass -File installer\\install.ps1 -Yes -NoShortcut -Models {{local.models}}" }
     },
     {
       when: "{{platform !== 'win32'}}",
       method: "shell.run",
       // Linux: the same steps (needs git, curl and a C/C++ compiler: sudo apt install build-essential)
-      params: { path: "app", message: "bash installer/install.sh --yes --no-shortcut --models {{local.models}}" }
+      params: { path: "app", env, on, message: "bash installer/install.sh --yes --no-shortcut --models {{local.models}}" }
     },
     { method: "notify", params: { html: "Forge Studio is installed. Press Start." } }
   ]
