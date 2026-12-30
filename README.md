@@ -17,6 +17,8 @@ language).
 - **Slow internet lines**: installing and updating wait up to 5 minutes for a package that stands
   still, instead of 30 seconds, and Pinokio no longer stops over a package Forge Studio can do without. If it still
   stops, press **Update** again: what has already come down is kept.
+- **Start without a model**: with no model on the disk yet, **Start** stopped before Forge Studio opened. Now it opens, and
+  **⬇ Models** at the top of the page downloads the first one.
 
 Press **Update** to get it.
 

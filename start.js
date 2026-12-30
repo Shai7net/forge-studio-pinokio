@@ -1,6 +1,8 @@
 module.exports = {
   daemon: true,
   // Each platform's step is followed by its own local.set, so `input.event` always comes from the step that ran.
+  // The word "error:" in the log does not stop the start (Pinokio's default): with no model on the disk yet Forge says so
+  // in an error and opens all the same, and the models are then downloaded from inside (the Models button).
   run: [{
     when: "{{platform === 'win32'}}",
     method: "shell.run",
@@ -16,6 +18,12 @@ module.exports = {
       on: [{
         event: "/(http:\\/\\/[0-9.:]+)/",
         done: true
+      }, {
+        event: "/errno/i",
+        break: false
+      }, {
+        event: "/error:/i",
+        break: false
       }]
     }
   }, {
@@ -38,6 +46,12 @@ module.exports = {
       on: [{
         event: "/(http:\\/\\/[0-9.:]+)/",
         done: true
+      }, {
+        event: "/errno/i",
+        break: false
+      }, {
+        event: "/error:/i",
+        break: false
       }]
     }
   }, {
