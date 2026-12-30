@@ -8,7 +8,17 @@ language).
 **Windows 10/11 or Linux, and an NVIDIA card with 8 GB or more** (like Forge Studio itself). RTX 50 cards
 (Blackwell) need driver 580 or newer.
 
-## What's new (0.1.20)
+## What's new (0.1.21)
+
+- **Video Studio → Replace video → A new place** (MiniMax-H3): the place is drawn sharp at the finished size, keeps the
+  light and colours of your picture, and at night its lamps fall on the people.
+- A file you deleted no longer stays in the **Recent** bar as a broken picture, and a picture sent to **Extras** opens
+  where you can use it.
+- New installations download 150 MB less.
+
+Press **Update** to get it.
+
+## 0.1.20
 
 - Before this release every tab's main button was run in a fresh installation's default settings. What that found is
   fixed: **Send to Cleaner** under a picture did nothing, **Wildcards Manager** appeared twice in the top bar, and the
@@ -19,8 +29,6 @@ language).
   stops, press **Update** again: what has already come down is kept.
 - **Start without a model**: with no model on the disk yet, **Start** stopped before Forge Studio opened. Now it opens, and
   **⬇ Models** at the top of the page downloads the first one.
-
-Press **Update** to get it.
 
 ## 0.1.19
 
